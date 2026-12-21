@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap");
 
-:root { --steel: #1c1f24; --ink: #22262c; --muted: #666d76; --light: #f2f1ee; --orange: #f28c1b; --line: #dedcd7; }
+:root { --steel: #1c1f24; --ink: #22262c; --muted: #666d76; --light: #f2f1ee; --orange: #f59a35; --line: #dedcd7; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: Barlow, system-ui, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
